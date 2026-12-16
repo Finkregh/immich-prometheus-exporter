@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [3.0.14](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/compare/9050559bfa3d02c038ada7f060853161ec1afe77..3.0.14) - 2026-12-16
+#### Miscellaneous Chores
+- (**deps**) update all dependencies - ([9050559](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/9050559bfa3d02c038ada7f060853161ec1afe77)) - Renovate Bot
+
+- - -
+
 ## [3.0.13](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/compare/b896baf79b9bed37d34cda22583848e8b448bf33..3.0.13) - 2026-10-28
 #### Miscellaneous Chores
 - (**deps**) update all dependencies - ([b896baf](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/b896baf79b9bed37d34cda22583848e8b448bf33)) - Renovate Bot
