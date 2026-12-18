@@ -281,7 +281,7 @@ wheels = [
 
 [[package]]
 name = "immich-prometheus-exporter"
-version = "3.0.14"
+version = "3.0.15"
 source = { editable = "." }
 dependencies = [
     { name = "prometheus-client" },

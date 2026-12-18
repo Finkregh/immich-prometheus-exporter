@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [3.0.15](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/compare/c48e26bb968ff0c03692bb73cad22673ced2d117..3.0.15) - 2026-12-18
+#### Miscellaneous Chores
+- (**deps**) update dependency urllib3 to v2.8.0 [security] - ([225da87](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/225da87fc28d4008f8c5c4890f257b266e6efc9b)) - Renovate Bot
+- (**deps**) update dependency idna to v3.15 [security] - ([6fc0cad](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/6fc0cad9ba0895f4fe5245156abcc8fe88939c24)) - Renovate Bot
+- (**deps**) update dependency certifi to v2026.10.18 [security] - ([c48e26b](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/c48e26bb968ff0c03692bb73cad22673ced2d117)) - Renovate Bot
+
+- - -
+
 ## [3.0.14](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/compare/9050559bfa3d02c038ada7f060853161ec1afe77..3.0.14) - 2026-12-16
 #### Miscellaneous Chores
 - (**deps**) update all dependencies - ([9050559](https://https://git.h.oluflorenzen.de/finkregh/immich-prometheus-exporter/commit/9050559bfa3d02c038ada7f060853161ec1afe77)) - Renovate Bot
